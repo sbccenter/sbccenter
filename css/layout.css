@@ -1,0 +1,275 @@
+/* Layout Styles - Navigation, Hero, Footer, Sections */
+
+/* Navigation - Modern & Professional */
+.navbar {
+    background: var(--white) !important;
+    box-shadow: var(--shadow-sm);
+    padding: 1rem 0;
+    transition: var(--transition);
+    border-bottom: 2px solid var(--accent-color);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: var(--primary-color) !important;
+    font-size: 1.5rem;
+    transition: var(--transition);
+}
+
+.navbar-brand:hover {
+    color: var(--navy-color) !important;
+}
+
+.nav-link {
+    color: var(--navy-color) !important;
+    font-weight: 500;
+    margin: 0 0.25rem;
+    transition: var(--transition);
+    position: relative;
+    border-radius: var(--border-radius);
+    padding: 0.5rem 1rem !important;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 2px;
+    background: var(--primary-color);
+    transition: var(--transition);
+}
+
+.nav-link:hover {
+    color: var(--primary-color) !important;
+}
+
+.nav-link:hover::after {
+    width: 80%;
+}
+
+.nav-link.active {
+    color: var(--primary-color) !important;
+    font-weight: 600;
+}
+
+.nav-link.active::after {
+    width: 80%;
+    background: var(--primary-color);
+}
+
+/* Hero Section - Using Primary Teal for Headers */
+.hero-section {
+    background: var(--gradient-primary);
+    color: var(--white);
+    padding: 100px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    /* background: 
+        radial-gradient(circle at 20% 50%, rgba(200, 163, 79, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(32, 195, 169, 0.1) 0%, transparent 50%); */
+    opacity: 0.5;
+}
+
+.hero-section::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 100px;
+   /* background: linear-gradient(to bottom, transparent, var(--white));*/
+}
+
+/* Page Header - Using Navy for Key Sections */
+.page-header {
+    background: var(--gradient-navy);
+    position: relative;
+    border-bottom: 3px solid var(--accent-color);
+}
+
+.page-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 30% 50%, rgba(200, 163, 79, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 70% 50%, rgba(28, 55, 106, 0.1) 0%, transparent 50%);
+    opacity: 0.3;
+}
+
+/* Footer - Using Navy Background */
+footer {
+    background: var(--gradient-navy);
+    color: var(--white);
+    padding: 3rem 0 1rem;
+    position: relative;
+    overflow: hidden;
+    border-top: 3px solid var(--accent-color);
+}
+
+/* Ensure footer uses navy */
+footer.bg-primary {
+    background: var(--gradient-navy) !important;
+}
+
+footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--gradient-accent);
+}
+
+footer h5 {
+    color: var(--accent-color);
+    margin-bottom: 1rem;
+    font-weight: 700;
+    position: relative;
+}
+
+footer h5::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 50px;
+    height: 2px;
+    background: var(--accent-color);
+}
+
+footer a {
+    color: rgba(255, 255, 255, 0.9);
+    transition: var(--transition);
+}
+
+footer a:hover {
+    color: var(--accent-color);
+    padding-left: 5px;
+}
+
+/* Stats Section - Using Navy Background for Key Sections */
+.stat-item {
+    padding: 2rem 1rem;
+    text-align: center;
+    transition: var(--transition);
+    position: relative;
+}
+
+/* Stats section background - Navy for key sections */
+section.bg-primary.text-white {
+    background: var(--gradient-navy) !important;
+}
+
+.stat-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: var(--accent-color);
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.stat-item:hover {
+    transform: translateY(-5px);
+}
+
+.stat-item:hover::before {
+    opacity: 1;
+}
+
+.stat-item i {
+    color: var(--accent-color);
+    margin-bottom: 1rem;
+    transition: var(--transition);
+}
+
+.stat-item:hover i {
+    transform: scale(1.2);
+    color: var(--primary-color);
+}
+
+/* Decorative Background Elements */
+.bg-pattern {
+    position: relative;
+    overflow: hidden;
+    background: var(--white);
+}
+
+.bg-pattern::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 20% 80%, var(--primary-lighter) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, var(--navy-lighter) 0%, transparent 50%),
+        radial-gradient(circle at 40% 40%, var(--accent-lighter) 0%, transparent 50%);
+    z-index: -1;
+}
+
+/* Section Dividers - Using Warm Gold for dividing lines */
+.section-divider {
+    height: 3px;
+    background: var(--gradient-accent);
+    border-radius: 2px;
+    margin: 3rem 0;
+    position: relative;
+    max-width: 100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Dividing lines - Using Warm Gold */
+hr {
+    border-top: 2px solid var(--accent-color);
+    opacity: 0.3;
+}
+
+hr.bg-light {
+    border-top: 2px solid var(--accent-color);
+    opacity: 0.5;
+}
+
+.section-divider::before {
+    content: '';
+    position: absolute;
+    top: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 15px;
+    height: 15px;
+    background: var(--accent-color);
+    border-radius: 50%;
+    box-shadow: var(--shadow-accent);
+}
+
+/* Map Container */
+.map-container {
+    border-radius: var(--border-radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+

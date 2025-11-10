@@ -1,0 +1,56 @@
+/* CSS Variables - Professional Color Scheme */
+:root {
+    /* Primary Colors */
+    --primary-color: #20C3A9;        /* Primary Teal - Headers, navigation, main buttons */
+    --navy-color: #1c6a1c;           /* Dark Navy - Text, backgrounds for key sections */
+    --background-color: #FFFFFF;      /* Clean White - Main backgrounds */
+    --text-color: #f2f3f2;           /* Dark Navy - Text */
+    --accent-color: #C8A34F;         /* Warm Gold/Yellow - Accents, dividing lines, badges */
+    
+    /* Derived Colors */
+    --primary-dark: #1a9d87;
+    --primary-light: rgba(32, 195, 169, 0.1);
+    --primary-lighter: rgba(32, 195, 86, 0.05);
+    --navy-light: rgba(28, 106, 41, 0.1);
+    --navy-lighter: rgba(28, 106, 45, 0.05);
+    --accent-light: rgba(200, 163, 79, 0.15);
+    --accent-lighter: rgba(200, 163, 79, 0.1);
+    --text-dark: #1c6a2d;
+    --text-light: #c9c9c9;
+    --text-muted: #6b7a95;
+    --white: #ffffff;
+    --gray-light: #f8f9fa;
+    --gray-medium: #e9ecef;
+    --gray-dark: #495057;
+    --success-color: #20C3A9;
+    --warning-color: #C8A34F;
+    --error-color: #dc3545;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, #20C3A9 0%, #1a9d87 100%);
+    --gradient-navy: linear-gradient(135deg, #1c6a26 0%, #152a52 100%);
+    --gradient-accent: linear-gradient(135deg, #C8A34F 0%, #b8943f 100%);
+    --gradient-hero: linear-gradient(135deg, #20C3A9 0%, #1C376A 100%);
+    
+    /* Shadows - Modern & Subtle */
+    --shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.12);
+    --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.15);
+    --shadow-xl: 0 12px 40px rgba(0, 0, 0, 0.18);
+    --shadow-primary: 0 4px 20px rgba(32, 195, 169, 0.25);
+    --shadow-navy: 0 4px 20px rgba(28, 55, 106, 0.25);
+    --shadow-accent: 0 4px 20px rgba(200, 163, 79, 0.3);
+    
+    /* Border Radius */
+    --border-radius: 0.75rem;
+    --border-radius-lg: 1.25rem;
+    --border-radius-xl: 1.5rem;
+    --border-radius-small: 0.5rem;
+    
+    /* Transitions */
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: all 0.2s ease;
+    --transition-slow: all 0.5s ease;
+}
+

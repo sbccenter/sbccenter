@@ -1,0 +1,96 @@
+/* Base Styles - Global Styles & Typography */
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.7;
+    color: var(--text-color);
+    background-color: var(--background-color);
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography */
+h1, h2, h3, h4, h6 {
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--text-color);
+}
+
+h5 {
+    color: var(--accent-color);
+}
+
+h1, h2, h3 {
+    color: var(--navy-color);
+}
+
+/* Headers should use primary teal for emphasis */
+h1.text-primary, h2.text-primary, h3.text-primary {
+    color: var(--primary-color) !important;
+}
+
+.display-4 {
+    font-weight: 700;
+    color: var(--white);
+}
+
+.display-5 {
+    font-weight: 700;
+    color: var(--navy-color);
+}
+
+.lead {
+    font-weight: 400;
+    line-height: 1.7;
+    color: var(--text-light);
+}
+
+.text-muted {
+    color: var(--text-muted) !important;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--gray-light);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--navy-color);
+}
+
+/* Print Styles */
+@media print {
+    .whatsapp-chat,
+    .navbar,
+    footer {
+        display: none !important;
+    }
+    
+    body {
+        font-size: 12pt;
+        line-height: 1.5;
+    }
+    
+    .card {
+        box-shadow: none !important;
+        border: 1px solid #ccc !important;
+    }
+}
+
